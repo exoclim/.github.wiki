@@ -1,10 +1,8 @@
-# XIOS walkthrough
-
 XIOS = XML I/O Server
 
 Developed at IPSL: http://forge.ipsl.jussieu.fr/ioserver/wiki
 
-# Hello World example
+## Hello World example
 
 ```xml
 <xios>
