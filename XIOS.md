@@ -1,6 +1,6 @@
 ## Tips and tricks on XIOS - the I/O component of LFRic.
 
-* [Tutorial (in PDF)](https://forge.ipsl.jussieu.fr/ioserver/raw-attachment/wiki/WikiStart/XIOS-tutorial.pdf)
+* [XIOS website](https://forge.ipsl.jussieu.fr/ioserver/wiki)
 
 ## Examples of the output on a lat-lon grid
 
